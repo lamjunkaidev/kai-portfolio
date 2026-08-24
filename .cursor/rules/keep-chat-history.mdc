@@ -1,0 +1,7 @@
+# Keep chat history
+
+Cursor stores Agent chats by **workspace folder path**. Closing the window does not delete them.
+
+- Always treat prior transcripts as still available.
+- Canonical folder: `/home/hi/Documents/workana/kai`
+- Layout reference: `/home/hi/Documents/workana/Daniel/0-daniel-portfolio`

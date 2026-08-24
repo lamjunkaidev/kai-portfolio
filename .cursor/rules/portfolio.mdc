@@ -1,0 +1,16 @@
+---
+description: Portfolio project conventions for Lam Junkai site
+alwaysApply: true
+---
+
+# Lam Junkai portfolio — agent rules
+
+- This is a **dark-theme** single-page React + Vite + Tailwind portfolio.
+- **All content** (profile, skills, projects, work, education) lives in `src/data/portfolio.ts`. Prefer editing that file for copy changes.
+- Project preview images live in `public/images/projects/`. Avatar: `public/images/avatar.png`. Bump `?v=` on image paths after replacing assets.
+- Skills: filter chips filter `SKILL_ITEMS` by category; keep individual cards with % + progress bar.
+- Projects: image on top, white text panel below, **Visit →** opens `project.url` in a new tab.
+- GitHub is `https://github.com/lamjunkai`. LinkedIn is `https://www.linkedin.com/in/lamjunkai`.
+- Keep the dark theme unless the user asks to change it.
+- Read `AGENTS.md` at the repo root for full portable context.
+- Canonical folder: `/home/hi/Documents/workana/kai`.
