@@ -46,7 +46,6 @@ After replacing an image, bump the `?v=` query on that path in `portfolio.ts` (c
 ## For AI assistants / new chats
 
 Read **`AGENTS.md`** in this repo for full project context, conventions, and edit map.
-There is also `.cursor/rules/portfolio.mdc` for always-on agent guidance in Cursor.
 
 ## Deploy
 
