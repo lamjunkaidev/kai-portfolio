@@ -1,12 +1,12 @@
-# AGENTS.md — Lam Junkai Portfolio
+# AGENTS.md — HoKai Portfolio
 
 Guidance for AI assistants (and humans) working in this repo after a clone/copy.
 Cursor chat history does **not** travel with the git repo — this file is the portable context.
 
 ## Project identity
 
-- **Owner:** Lam Junkai (display: Lam Junkai)
-- **Role:** Senior Full Stack & Blockchain Engineer (Hong Kong, 15+ years)
+- **Owner:** HoKai (display: HoKai)
+- **Role:** Senior Full Stack & Blockchain Engineer (Hong Kong, 8 years)
 - **GitHub:** https://github.com/lamjunkai
 - **LinkedIn:** https://www.linkedin.com/in/lamjunkai
 - **Email:** not provided yet — contact form copies the message and opens LinkedIn

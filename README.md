@@ -1,6 +1,6 @@
-# Lam Junkai — Portfolio
+# HoKai — Portfolio
 
-Personal portfolio for **Lam Junkai**, Senior Full Stack & Blockchain Engineer based in Hong Kong.
+Personal portfolio for **HoKai**, Senior Full Stack & Blockchain Engineer based in Hong Kong.
 
 ## Stack
 

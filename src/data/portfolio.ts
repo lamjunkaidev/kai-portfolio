@@ -49,22 +49,22 @@ export interface Education {
 }
 
 export const PROFILE = {
-  name: 'Lam Junkai',
-  shortName: 'Lam Junkai',
-  firstName: 'Kai',
+  name: 'HoKai',
+  shortName: 'HoKai',
+  firstName: 'HoKai',
   title: 'Senior Full Stack & Blockchain Engineer',
   location: 'Hong Kong',
-  experienceYears: '15+',
+  experienceYears: '8',
   email: '',
   github: 'https://github.com/lamjunkai',
   githubHandle: 'lamjunkai',
   linkedin: 'https://www.linkedin.com/in/lamjunkai',
-  avatar: '/images/avatar.png?v=2',
+  avatar: '/images/avatar.png?v=4',
   headline:
     'Senior full stack and blockchain engineer building scalable SaaS, CRM, and Web3-ready systems.',
-  bio: `Results-driven Senior Full Stack & Blockchain Engineer based in Hong Kong, with more than fifteen years of experience designing enterprise web applications, CRM platforms, AI-powered automation systems, customer management software, email marketing platforms, API integrations, cloud infrastructure, scalable SaaS solutions, and blockchain applications using Python, PHP, JavaScript, React, FastAPI, Laravel, MySQL, PostgreSQL, AWS, Docker, Solidity, and AI technologies.`,
+  bio: `Results-driven Senior Full Stack & Blockchain Engineer based in Hong Kong, with eight years of experience designing enterprise web applications, CRM platforms, AI-powered automation systems, customer management software, email marketing platforms, API integrations, cloud infrastructure, scalable SaaS solutions, and blockchain applications using Python, PHP, JavaScript, React, FastAPI, Laravel, MySQL, PostgreSQL, AWS, Docker, Solidity, and AI technologies.`,
   highlights: [
-    { label: 'Years Building', value: '15+' },
+    { label: 'Years Building', value: '8' },
     { label: 'Focus', value: 'Full Stack' },
     { label: 'Delivery', value: 'End-to-End' },
   ],
@@ -192,7 +192,7 @@ export const EXPERIENCE: Experience[] = [
     title: 'Senior Full Stack & Blockchain Engineer',
     company: 'Independent Consultant',
     location: 'Hong Kong · Remote',
-    period: 'Jan 2021 — Present',
+    period: 'Jan 2023 — Present',
     bullets: [
       'Architected enterprise CRM platforms with modular services, role-based access, and analytics dashboards for sales and support teams.',
       'Developed bulk email marketing systems with segmentation, queue-based delivery, SendGrid integration, and campaign performance tracking.',
@@ -208,7 +208,7 @@ export const EXPERIENCE: Experience[] = [
     title: 'Full Stack Software Engineer',
     company: 'Northline Digital Studio',
     location: 'Hong Kong · Contract',
-    period: 'Mar 2015 — Dec 2020',
+    period: 'Mar 2020 — Dec 2022',
     bullets: [
       'Built CRM and customer management solutions end-to-end, from database design through React interfaces and Laravel APIs.',
       'Created production React and Laravel applications for business clients, focusing on maintainable architecture and clear UX flows.',
@@ -222,7 +222,7 @@ export const EXPERIENCE: Experience[] = [
     title: 'Software Developer',
     company: 'Orbit Web Collective',
     location: 'Hong Kong · Contract',
-    period: 'Jun 2010 — Feb 2015',
+    period: 'Jun 2018 — Feb 2020',
     bullets: [
       'Developed business web applications for early-stage clients, covering core CRUD workflows, auth, and admin tooling.',
       'Integrated third-party REST APIs for payments, messaging, and operational data exchange.',
@@ -238,7 +238,7 @@ export const EDUCATION: Education[] = [
     id: 'hku',
     degree: 'Bachelor of Science in Computer Science',
     school: 'The University of Hong Kong',
-    period: '2006 — 2010',
+    period: '2014 — 2018',
     note: 'Foundational training in software engineering, systems design, databases, and web application development.',
   },
 ]
